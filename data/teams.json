@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T16:16:39Z",
+  "generated_at": "2026-12-04T05:11:35Z",
   "source": "sanitize-registry",
   "stages": [
     {
@@ -366,10 +366,29 @@
       "repo": "hrtech2026/team-other-07",
       "repo_url": "https://github.com/hrtech2026/team-other-07",
       "stage_declared": "idea",
-      "stage_derived": "idea",
-      "progress": 0.1,
-      "members": [],
-      "stakeholders": [],
+      "stage_derived": "as_is",
+      "progress": 0.4,
+      "members": [
+        {
+          "name": "Артём Емелин",
+          "role": "captain"
+        },
+        {
+          "name": "Максим Ильин",
+          "role": "analyst"
+        },
+        {
+          "name": "Денис Окулов",
+          "role": "architect"
+        }
+      ],
+      "stakeholders": [
+        "Сотрудник",
+        "HR-специалист",
+        "Непосредственный руководитель",
+        "HR-аналитик",
+        "Руководство компании"
+      ],
       "concept": "Система поддержки HR и руководителей для анализа факторов текучести, приоритизации проверок и фиксации действий по удержанию сотрудников.",
       "artifacts": {
         "01_problem": true,
@@ -379,8 +398,8 @@
         "05_glossary": true
       },
       "artifacts_filled": {
-        "01_problem": false,
-        "02_asis_analysis": false,
+        "01_problem": true,
+        "02_asis_analysis": true,
         "03_tobe_architecture": false,
         "04_requirements": false,
         "05_glossary": false
@@ -390,9 +409,9 @@
         "tobe": true
       },
       "repo_stats": {
-        "commits": 3,
-        "authors_count": 1,
-        "last_commit_at": "2026-12-03T19:16:02+03:00"
+        "commits": 8,
+        "authors_count": 3,
+        "last_commit_at": "2026-12-03T20:06:45+03:00"
       },
       "expert_score": null,
       "expert_scores": null
