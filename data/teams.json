@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T05:11:35Z",
+  "generated_at": "2026-12-05T13:18:00Z",
   "source": "sanitize-registry",
   "stages": [
     {
@@ -366,8 +366,8 @@
       "repo": "hrtech2026/team-other-07",
       "repo_url": "https://github.com/hrtech2026/team-other-07",
       "stage_declared": "idea",
-      "stage_derived": "as_is",
-      "progress": 0.4,
+      "stage_derived": "requirements",
+      "progress": 0.9,
       "members": [
         {
           "name": "Артём Емелин",
@@ -400,18 +400,18 @@
       "artifacts_filled": {
         "01_problem": true,
         "02_asis_analysis": true,
-        "03_tobe_architecture": false,
-        "04_requirements": false,
-        "05_glossary": false
+        "03_tobe_architecture": true,
+        "04_requirements": true,
+        "05_glossary": true
       },
       "diagrams": {
         "asis": true,
         "tobe": true
       },
       "repo_stats": {
-        "commits": 8,
-        "authors_count": 3,
-        "last_commit_at": "2026-12-03T20:06:45+03:00"
+        "commits": 21,
+        "authors_count": 4,
+        "last_commit_at": "2026-12-04T11:27:07+03:00"
       },
       "expert_score": null,
       "expert_scores": null
