@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T13:27:08Z",
+  "generated_at": "2026-12-08T14:13:32Z",
   "source": "sanitize-registry",
   "stages": [
     {
@@ -116,9 +116,9 @@
         "tobe": true
       },
       "repo_stats": {
-        "commits": 30,
-        "authors_count": 5,
-        "last_commit_at": "2026-12-03T16:12:27+03:00"
+        "commits": 21,
+        "authors_count": 3,
+        "last_commit_at": "2026-11-28T05:44:58Z"
       },
       "expert_score": null,
       "expert_scores": null
@@ -174,9 +174,9 @@
         "tobe": true
       },
       "repo_stats": {
-        "commits": 35,
-        "authors_count": 3,
-        "last_commit_at": "2026-12-03T16:12:33+03:00"
+        "commits": 24,
+        "authors_count": 2,
+        "last_commit_at": "2026-11-25T07:01:26Z"
       },
       "expert_score": null,
       "expert_scores": null
@@ -233,9 +233,9 @@
         "tobe": true
       },
       "repo_stats": {
-        "commits": 16,
-        "authors_count": 6,
-        "last_commit_at": "2026-12-03T16:12:40+03:00"
+        "commits": 7,
+        "authors_count": 4,
+        "last_commit_at": "2026-11-19T14:19:33Z"
       },
       "expert_score": null,
       "expert_scores": null
@@ -291,9 +291,9 @@
         "tobe": true
       },
       "repo_stats": {
-        "commits": 44,
-        "authors_count": 4,
-        "last_commit_at": "2026-12-03T16:12:46+03:00"
+        "commits": 35,
+        "authors_count": 3,
+        "last_commit_at": "2026-11-09T12:46:27Z"
       },
       "expert_score": null,
       "expert_scores": null
@@ -349,9 +349,9 @@
         "tobe": true
       },
       "repo_stats": {
-        "commits": 33,
-        "authors_count": 3,
-        "last_commit_at": "2026-12-03T16:12:52+03:00"
+        "commits": 23,
+        "authors_count": 1,
+        "last_commit_at": "2026-12-01T07:28:06Z"
       },
       "expert_score": null,
       "expert_scores": null
@@ -411,9 +411,9 @@
         "tobe": true
       },
       "repo_stats": {
-        "commits": 23,
-        "authors_count": 4,
-        "last_commit_at": "2026-12-06T13:44:20+03:00"
+        "commits": 20,
+        "authors_count": 2,
+        "last_commit_at": "2026-12-06T10:44:20Z"
       },
       "expert_score": null,
       "expert_scores": null
@@ -460,23 +460,25 @@
         "02_asis_analysis": true,
         "03_tobe_architecture": true,
         "04_requirements": true,
-        "05_glossary": true
+        "05_glossary": true,
+        "06_reflection": true
       },
       "artifacts_filled": {
         "01_problem": true,
         "02_asis_analysis": true,
         "03_tobe_architecture": true,
         "04_requirements": true,
-        "05_glossary": true
+        "05_glossary": true,
+        "06_reflection": true
       },
       "diagrams": {
         "asis": true,
         "tobe": true
       },
       "repo_stats": {
-        "commits": 27,
-        "authors_count": 5,
-        "last_commit_at": "2026-12-03T16:07:32+03:00"
+        "commits": 30,
+        "authors_count": 4,
+        "last_commit_at": "2026-12-08T11:52:32Z"
       },
       "expert_score": null,
       "expert_scores": null
