@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T14:18:59Z",
+  "generated_at": "2026-12-09T13:45:37Z",
   "source": "sanitize-registry",
   "stages": [
     {
@@ -219,23 +219,25 @@
         "02_asis_analysis": true,
         "03_tobe_architecture": true,
         "04_requirements": true,
-        "05_glossary": true
+        "05_glossary": true,
+        "06_reflection": true
       },
       "artifacts_filled": {
         "01_problem": true,
         "02_asis_analysis": true,
         "03_tobe_architecture": true,
         "04_requirements": true,
-        "05_glossary": true
+        "05_glossary": true,
+        "06_reflection": true
       },
       "diagrams": {
         "asis": true,
         "tobe": true
       },
       "repo_stats": {
-        "commits": 7,
+        "commits": 12,
         "authors_count": 4,
-        "last_commit_at": "2026-11-19T14:19:33Z"
+        "last_commit_at": "2026-12-08T22:30:14Z"
       },
       "expert_score": null,
       "expert_scores": null
