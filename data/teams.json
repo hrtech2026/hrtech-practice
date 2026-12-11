@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T17:54:19Z",
+  "generated_at": "2026-12-10T19:38:56Z",
   "source": "sanitize-registry",
   "stages": [
     {
@@ -293,9 +293,9 @@
         "tobe": true
       },
       "repo_stats": {
-        "commits": 35,
+        "commits": 43,
         "authors_count": 3,
-        "last_commit_at": "2026-11-09T12:46:27Z"
+        "last_commit_at": "2026-12-09T20:15:06Z"
       },
       "expert_score": null,
       "expert_scores": null
